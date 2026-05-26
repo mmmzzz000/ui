@@ -1,0 +1,25 @@
+{
+  "$schema": "https://mzui.dev/schema/registry.json",
+  "name": "mzui",
+  "homepage": "https://mzui.dev",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Displays a button or a component that looks like a button.",
+      "files": [
+        {
+          "path": "src/components/button/button.ts",
+          "type": "registry:ui"
+        }
+      ],
+      "dependencies": [
+        "lit",
+        "class-variance-authority",
+        "clsx",
+        "tailwind-merge"
+      ]
+    }
+  ]
+}

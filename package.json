@@ -1,0 +1,18 @@
+{
+  "name": "mzui",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @mzui/ui",
+    "build": "npm run build -w @mzui/ui",
+    "docs:dev": "npm run dev -w @mzui/docs",
+    "docs:build": "npm run build -w @mzui/docs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

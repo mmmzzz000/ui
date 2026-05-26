@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mzui — Lit UI Components</title>
+    <link rel="stylesheet" href="/src/styles/globals.css" />
+  </head>
+  <body class="min-h-screen bg-background font-sans antialiased p-8">
+    <div class="max-w-3xl mx-auto space-y-12">
+      <header>
+        <h1 class="text-3xl font-bold tracking-tight">mzui</h1>
+        <p class="text-muted-foreground mt-1">shadcn スタイルの Lit UI コンポーネントライブラリ</p>
+      </header>
+
+      <!-- Button -->
+      <section class="space-y-4">
+        <h2 class="text-xl font-semibold border-b pb-2">Button</h2>
+
+        <div>
+          <h3 class="text-sm font-medium text-muted-foreground mb-3">Variants</h3>
+          <div class="flex flex-wrap gap-3">
+            <mz-button variant="default">Default</mz-button>
+            <mz-button variant="secondary">Secondary</mz-button>
+            <mz-button variant="destructive">Destructive</mz-button>
+            <mz-button variant="outline">Outline</mz-button>
+            <mz-button variant="ghost">Ghost</mz-button>
+            <mz-button variant="link">Link</mz-button>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-medium text-muted-foreground mb-3">Sizes</h3>
+          <div class="flex flex-wrap items-center gap-3">
+            <mz-button size="lg">Large</mz-button>
+            <mz-button size="default">Default</mz-button>
+            <mz-button size="sm">Small</mz-button>
+            <mz-button size="icon" variant="outline">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </mz-button>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-medium text-muted-foreground mb-3">Disabled</h3>
+          <div class="flex flex-wrap gap-3">
+            <mz-button disabled>Default</mz-button>
+            <mz-button variant="outline" disabled>Outline</mz-button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dark mode toggle -->
+      <section class="space-y-4">
+        <h2 class="text-xl font-semibold border-b pb-2">Dark Mode</h2>
+        <mz-button id="theme-toggle" variant="outline">ダークモード切替</mz-button>
+      </section>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+    <script>
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark')
+      })
+    </script>
+  </body>
+</html>
